@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+     <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        height: 100vh;
+        background: linear-gradient(135deg, #6a11cb, #2575fc);
+        display: flex;
+        flex-direction: column;
+    }
+
+    header {
+        background: transparent;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        font-size: 24px;
+        font-weight: bold;
+    }
+
+    main {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex: 1;
+    }
+
+    form {
+        background: rgb(75, 136, 186);
+        padding: 30px;
+        border-radius: 15px;
+        width: 350px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        text-align: left;
+    }
+
+    label {
+        font-weight: bold;
+        color: #333;
+    }
+
+    input, select {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        margin-bottom: 15px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        outline: none;
+        transition: 0.3s;
+    }
+
+    input:focus, select:focus {
+        border-color: #6a11cb;
+        box-shadow: 0 0 5px rgba(106,17,203,0.5);
+    }
+
+    button {
+        width: 48%;
+        padding: 10px;
+        border: solid black;
+        border-radius: 8px;
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button[type="submit"] {
+        background: linear-gradient(135deg, #6a11cb, #2575fc);
+    }
+
+    button[type="reset"] {
+        background: #ff4b5c;
+    }
+
+    button:hover {
+        opacity: 0.9;
+        transform: scale(1.05);
+    }
+
+    .btn-group {
+        display: flex;
+        justify-content: space-between;
+    }
+</style>
+    </style>
+   
+</div>
+</head>
+<body>
+    <header>
+        <h1>Registration Form  </h1>
+    </header>
+    <main>
+        <form action="">
+          <label for="Name ">Full Name :</label>
+          <input type="text" id="name" name = *name* required> <br> <br> 
+          <label for="Email">Your Email:</label>
+          <input type="text" id="Email" name = *Email* required> <br> <br>
+          <label for="Phone no"> Phone no   :</label>
+          <input type="text" id="Phone no" name = *Phone no* required> <br>
+          <br><label for="gender">Gender : </label>
+          <select name="gender" id="gender">
+            <option value="male">Male</option>
+             <option value="Female">Female</option>
+              <option value="Transgender">Transgender</option>
+
+        </select><br>
+
+<br><label for="Country">Country : </label>
+          <select name="Country" id="Country">
+            <option value="India">India</option>
+             <option value="America">America</option>
+              <option value="Australia ">Australia</option>
+              
+        </select> <br>
+
+        </select><br>
+
+<br><label for="City">City : </label>
+          <select name="City" id="City">
+            <option value="New Delhi">New delhi</option>
+             <option value="Uttarpradesh">Uttarpradesh</option>
+              <option value="Haryana ">Haryana</option>
+              <option value="Punjab ">Punjab</option>
+        </select> <br>
+
+
+<br><button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+
+
+        </form>
+    </main>
+</body>
+</html>
